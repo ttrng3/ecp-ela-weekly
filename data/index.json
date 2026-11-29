@@ -1,6 +1,6 @@
 {
- "generatedUtc": "2026-11-08T14:19:03Z",
- "current": "2026-W44",
+ "generatedUtc": "2026-11-29T14:16:09Z",
+ "current": "2026-W47",
  "projects": {
   "ecp": {
    "name": "Eco Central Park",
@@ -18,7 +18,8 @@
   "2026-W40": "2026-W40",
   "2026-W41": "2026-W41",
   "2026-W43": "2026-W43",
-  "2026-W44": "2026-W44"
+  "2026-W44": "2026-W44",
+  "2026-W47": "2026-W47"
  },
  "pages": "https://ttrng3.github.io/ecp-ela-weekly/",
  "repo": "https://github.com/ttrng3/ecp-ela-weekly"
